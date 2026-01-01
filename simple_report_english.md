@@ -85,5 +85,12 @@ The following examples demonstrate the model's translation quality after 10 epoc
 
 ---
 
-## 3. BLEU Score
-**Final Test BLEU Score:** 0.5653
+## 3. Evaluation Metrics (Test Set)
+
+We evaluated the model using both traditional (BLEU, METEOR) and semantic (BERTScore) metrics on unseen test data.
+
+| Metric | Score | Interpretation |
+| :--- | :--- | :--- |
+| **BLEU** | **0.5240** | High n-gram overlap with reference. |
+| **METEOR** | **0.7447** | Excellent alignment including synonyms/stemming. |
+| **BERTScore (F1)**| **0.9261** | Outstanding semantic similarity (meaning preservation). |
